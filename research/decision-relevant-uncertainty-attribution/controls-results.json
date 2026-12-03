@@ -1,0 +1,172 @@
+{
+  "shift_and_fidelity": {
+    "max_shift_policy_error": 3.6637359812630166e-14,
+    "argmax_changes_after_offset": 0,
+    "model_variance_shares_offset_contrast": [
+      0.9993753903810119,
+      0.0006246096189881367
+    ],
+    "oracle_value_sobol_offset_contrast": [
+      0,
+      1
+    ],
+    "rank_one_population_PCA": {
+      "relative_mse": 1.0000611966736737,
+      "training_mean_baseline_mse": 0.042937109708593,
+      "invalid_probability_fraction": 0.0
+    },
+    "mean_tv_from_barycenter": 0.17371902971142414,
+    "value_variance": 0.04291116166103566,
+    "degree_sweep": {
+      "1": {
+        "value_sobol_first": [
+          1.0621220185384367e-05,
+          0.9999893787798146
+        ],
+        "value_nominal": {
+          "relative_mse": 0.01576889930577038,
+          "training_mean_baseline_mse": 0.042937109708593,
+          "invalid_probability_fraction": 0.016
+        },
+        "value_shifted": {
+          "relative_mse": 1.081423762516103,
+          "training_mean_baseline_mse": 0.13429277951250376,
+          "invalid_probability_fraction": 0.4335
+        },
+        "policy_log_ratio_nominal": {
+          "relative_mse": 7.773262305344196e-31,
+          "training_mean_baseline_mse": 0.042937109708593,
+          "invalid_probability_fraction": 0.0
+        },
+        "policy_log_ratio_shifted": {
+          "relative_mse": 6.371644307550156e-31,
+          "training_mean_baseline_mse": 0.13429277951250376,
+          "invalid_probability_fraction": 0.0
+        }
+      },
+      "3": {
+        "value_sobol_first": [
+          1.600678451857103e-06,
+          0.9999769653709958
+        ],
+        "value_nominal": {
+          "relative_mse": 0.0007031379833826178,
+          "training_mean_baseline_mse": 0.042937109708593,
+          "invalid_probability_fraction": 0.0
+        },
+        "value_shifted": {
+          "relative_mse": 3.34272015072046,
+          "training_mean_baseline_mse": 0.13429277951250376,
+          "invalid_probability_fraction": 0.0407
+        },
+        "policy_log_ratio_nominal": {
+          "relative_mse": 1.0865466758813141e-30,
+          "training_mean_baseline_mse": 0.042937109708593,
+          "invalid_probability_fraction": 0.0
+        },
+        "policy_log_ratio_shifted": {
+          "relative_mse": 1.0301364342247423e-30,
+          "training_mean_baseline_mse": 0.13429277951250376,
+          "invalid_probability_fraction": 0.0
+        }
+      },
+      "5": {
+        "value_sobol_first": [
+          2.3396493589035563e-07,
+          0.9999978089000153
+        ],
+        "value_nominal": {
+          "relative_mse": 5.134916082264409e-05,
+          "training_mean_baseline_mse": 0.042937109708593,
+          "invalid_probability_fraction": 0.0005
+        },
+        "value_shifted": {
+          "relative_mse": 25.86386345129407,
+          "training_mean_baseline_mse": 0.13429277951250376,
+          "invalid_probability_fraction": 0.2309
+        },
+        "policy_log_ratio_nominal": {
+          "relative_mse": 1.3651774011366384e-30,
+          "training_mean_baseline_mse": 0.042937109708593,
+          "invalid_probability_fraction": 0.0
+        },
+        "policy_log_ratio_shifted": {
+          "relative_mse": 2.055612184607938e-30,
+          "training_mean_baseline_mse": 0.13429277951250376,
+          "invalid_probability_fraction": 0.0
+        }
+      }
+    }
+  },
+  "dependent_inputs": {
+    "rho": 0.8,
+    "conditional_variance_shares": [
+      1,
+      0.6400000000000001
+    ],
+    "population_shapley_effects": [
+      0.6799999999999999,
+      0.32000000000000006
+    ],
+    "simulated_proxy_conditional_share": 0.6377191553680762,
+    "product_coefficient_shares_invalid_for_joint_law": [
+      1,
+      0
+    ]
+  },
+  "decision_controls": {
+    "fixed_A_value_sobol_with_shared_payoff_offset": [
+      1.0,
+      0.0
+    ],
+    "perfect_information_gains_for_X_Z": [
+      0.0,
+      0.5
+    ],
+    "noisy_Z_EVSI_at_75_percent_accuracy": 0.25,
+    "noisy_Z_net_EVSI_cost_0.30": -0.04999999999999999,
+    "deployed_policy_value_mean": 0.0,
+    "deployed_policy_expected_regret": 0.5,
+    "pure_interaction_first_total_shapley": [
+      [
+        0.0,
+        0.0
+      ],
+      [
+        1.0,
+        1.0
+      ],
+      [
+        0.5,
+        0.5
+      ]
+    ],
+    "pure_interaction_EVPI": 0.5,
+    "pure_interaction_single_mode_EVPPI": [
+      0.0,
+      0.0
+    ],
+    "seed_only_control": {
+      "reward_conditioned_explained_variance_fraction": 0,
+      "seed_conditioned_explained_variance_fraction": 1,
+      "reward_only_baseline_relative_mse": 1.0,
+      "mean_tv_from_barycenter": 0.38079707797788237
+    },
+    "constant_policy_constant_gold": {
+      "normalized_sobol": null,
+      "reason": "zero variance"
+    },
+    "same_mean_viability_counterexample": {
+      "always_zero_vs_symmetric_plus_minus_one": {
+        "expected_utility": [
+          0,
+          0
+        ],
+        "probability_below_zero": [
+          0,
+          0.5
+        ]
+      }
+    }
+  }
+}
