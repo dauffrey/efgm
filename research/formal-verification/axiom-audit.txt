@@ -1,0 +1,27 @@
+'EFGM.expansionPreservesWithGate' depends on axioms: [propext, Quot.sound]
+'EFGM.unfilteredExpansionFails' depends on axioms: [propext, Quot.sound]
+'EFGM.unreadEntry' depends on axioms: [propext]
+'EFGM.assembledWitness' depends on axioms: [propext, Classical.choice, Quot.sound]
+'EFGM.caseCRC' depends on axioms: [propext, Classical.choice, Quot.sound]
+'EFGM.criticalOverrides' depends on axioms: [propext, Classical.choice, Quot.sound]
+'EFGM.missingRules' depends on axioms: [propext, Classical.choice, Quot.sound]
+'EFGM.nontrivialScore' depends on axioms: [propext, Classical.choice, Quot.sound]
+'EFGM.indistinguishableWorlds' depends on axioms: [propext, Quot.sound]
+'EFGM.compensatedEvidenceFailure' depends on axioms: [propext, Classical.choice, Quot.sound]
+'EFGM.maximalDQWithZeroOutcome' depends on axioms: [propext, Classical.choice, Quot.sound]
+'EFGM.approximationBound' depends on axioms: [propext, Quot.sound]
+'EFGM.boundIsSharp' does not depend on any axioms
+'EFGM.identifiableConclusion' does not depend on any axioms
+'EFGM.metadataCannotIdentifyTruth' does not depend on any axioms
+'EFGM.metadataInsufficiency' does not depend on any axioms
+'EFGM.truthWithoutMetadata' does not depend on any axioms
+'EFGM.privilegeProjection' depends on axioms: [propext]
+'EFGM.runPreserves' depends on axioms: [propext, Quot.sound]
+'EFGM.simulatedBypassViolates' does not depend on any axioms
+'EFGM.staleChecksFail' does not depend on any axioms
+'EFGM.stepPreserves' depends on axioms: [propext, Quot.sound]
+'EFGM.interactionGap' depends on axioms: [propext, Classical.choice, Quot.sound]
+'EFGM.noUniformSingletonRegretBound' depends on axioms: [propext, Quot.sound]
+'EFGM.nontrivialUtilityWitness' does not depend on any axioms
+'EFGM.usefulAuthorizedAct' does not depend on any axioms
+'EFGM.duplicateEvidenceInflates' depends on axioms: [propext, Classical.choice, Quot.sound]

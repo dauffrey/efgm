@@ -1,0 +1,29 @@
+import EFGM
+
+#print axioms EFGM.expansionPreservesWithGate
+#print axioms EFGM.unfilteredExpansionFails
+#print axioms EFGM.unreadEntry
+#print axioms EFGM.assembledWitness
+#print axioms EFGM.caseCRC
+#print axioms EFGM.criticalOverrides
+#print axioms EFGM.missingRules
+#print axioms EFGM.nontrivialScore
+#print axioms EFGM.indistinguishableWorlds
+#print axioms EFGM.compensatedEvidenceFailure
+#print axioms EFGM.maximalDQWithZeroOutcome
+#print axioms EFGM.approximationBound
+#print axioms EFGM.boundIsSharp
+#print axioms EFGM.identifiableConclusion
+#print axioms EFGM.metadataCannotIdentifyTruth
+#print axioms EFGM.metadataInsufficiency
+#print axioms EFGM.truthWithoutMetadata
+#print axioms EFGM.privilegeProjection
+#print axioms EFGM.runPreserves
+#print axioms EFGM.simulatedBypassViolates
+#print axioms EFGM.staleChecksFail
+#print axioms EFGM.stepPreserves
+#print axioms EFGM.interactionGap
+#print axioms EFGM.noUniformSingletonRegretBound
+#print axioms EFGM.nontrivialUtilityWitness
+#print axioms EFGM.usefulAuthorizedAct
+#print axioms EFGM.duplicateEvidenceInflates
