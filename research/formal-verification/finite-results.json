@@ -1,0 +1,13 @@
+{
+  "classifier_grid_cases": 9261,
+  "strict_nontrivial_witness": {
+    "DQ": 0.8182,
+    "CRC": 0.5,
+    "classification": "Coherent and grounded"
+  },
+  "strict_zero_evidence_validity": {
+    "grounding": 0.75,
+    "DQ": 0.7889,
+    "classification": "Stable with watch items"
+  }
+}

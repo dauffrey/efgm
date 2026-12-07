@@ -1,0 +1,617 @@
+{
+  "source_commit": "de5d2d5368bbf69efb085e025ea2d29a98789db9",
+  "status_note": "REFUTED rows link verified negative or counterexample declarations. Read the counterexample and assumptions together.",
+  "propositions": [
+    {
+      "id": "EFGM-T01.01",
+      "mathematical_statement": "The exact default weighted assembler on its fully populated packet yields the fixed nontrivial score input.",
+      "canonical_source": "src/efgm/config/efgm-v2.0-baseline.json",
+      "assumptions": [
+        "A1"
+      ],
+      "status": "PROVEN",
+      "lean_declaration": "EFGM.assembledWitness",
+      "lean_source": "lean/EFGM/Consistency.lean",
+      "line": 34,
+      "axiom_dependencies": [
+        "propext",
+        "Classical.choice",
+        "Quot.sound"
+      ],
+      "counterexample_refs": [],
+      "verification_command": "cd lean && sh verify.sh",
+      "scientific_significance": "Connects the exact family weights and shared H field to the consistency witness."
+    },
+    {
+      "id": "EFGM-T01.02",
+      "mathematical_statement": "Nontrivial normalized rational v2 witness has a fifth-root witness, positive CRC and coherent result.",
+      "canonical_source": "docs/model-specification-v2.md",
+      "assumptions": [
+        "A1"
+      ],
+      "status": "PROVEN",
+      "lean_declaration": "EFGM.nontrivialScore",
+      "lean_source": "lean/EFGM/Consistency.lean",
+      "line": 7,
+      "axiom_dependencies": [
+        "propext",
+        "Classical.choice",
+        "Quot.sound"
+      ],
+      "counterexample_refs": [],
+      "verification_command": "cd lean && sh verify.sh",
+      "scientific_significance": "A rational consistency witness is available."
+    },
+    {
+      "id": "EFGM-T01.03",
+      "mathematical_statement": "Five closed cases distinguish unknown, N/A, renormalization and absent active mass.",
+      "canonical_source": "src/efgm/scoring_v2.py",
+      "assumptions": [
+        "A1"
+      ],
+      "status": "PROVEN",
+      "lean_declaration": "EFGM.missingRules",
+      "lean_source": "lean/EFGM/Consistency.lean",
+      "line": 14,
+      "axiom_dependencies": [
+        "propext",
+        "Classical.choice",
+        "Quot.sound"
+      ],
+      "counterexample_refs": [],
+      "verification_command": "cd lean && sh verify.sh",
+      "scientific_significance": "Missingness semantics have executable exact examples."
+    },
+    {
+      "id": "EFGM-T01.04",
+      "mathematical_statement": "Grounding below 0.40 always returns the critical label in the exact default classifier.",
+      "canonical_source": "src/efgm/config/efgm-v2.0-baseline.json",
+      "assumptions": [
+        "A1"
+      ],
+      "status": "PROVEN",
+      "lean_declaration": "EFGM.criticalOverrides",
+      "lean_source": "lean/EFGM/Consistency.lean",
+      "line": 22,
+      "axiom_dependencies": [
+        "propext",
+        "Classical.choice",
+        "Quot.sound"
+      ],
+      "counterexample_refs": [],
+      "verification_command": "cd lean && sh verify.sh",
+      "scientific_significance": "The first hard test is aggregate grounding."
+    },
+    {
+      "id": "EFGM-T01.05",
+      "mathematical_statement": "Fixed epsilon 0.01 gives CRC = -100 at Ei=0 and Eo=1.",
+      "canonical_source": "docs/model-specification-v2.md",
+      "assumptions": [
+        "A1"
+      ],
+      "status": "PROVEN",
+      "lean_declaration": "EFGM.caseCRC",
+      "lean_source": "lean/EFGM/Consistency.lean",
+      "line": 26,
+      "axiom_dependencies": [
+        "propext",
+        "Classical.choice",
+        "Quot.sound"
+      ],
+      "counterexample_refs": [
+        "CE10"
+      ],
+      "verification_command": "cd lean && sh verify.sh",
+      "scientific_significance": "Attains the analytic lower bound for the normalized default domain."
+    },
+    {
+      "id": "EFGM-T02.01",
+      "mathematical_statement": "A classifier of the same structurally complete metadata can be correct for both opposite truth values.",
+      "canonical_source": "src/efgm/scoring_v2.py:256",
+      "assumptions": [
+        "A2"
+      ],
+      "status": "REFUTED",
+      "lean_declaration": "EFGM.metadataCannotIdentifyTruth",
+      "lean_source": "lean/EFGM/Evidence.lean",
+      "line": 7,
+      "axiom_dependencies": [],
+      "counterexample_refs": [
+        "CE1"
+      ],
+      "verification_command": "cd lean && sh verify.sh",
+      "scientific_significance": "Universal truth identification from structural provenance is impossible."
+    },
+    {
+      "id": "EFGM-T02.02",
+      "mathematical_statement": "Complete metadata alone is sufficient for truth.",
+      "canonical_source": "src/efgm/scoring_v2.py:256",
+      "assumptions": [
+        "A2"
+      ],
+      "status": "REFUTED",
+      "lean_declaration": "EFGM.metadataInsufficiency",
+      "lean_source": "lean/EFGM/Evidence.lean",
+      "line": 13,
+      "axiom_dependencies": [],
+      "counterexample_refs": [
+        "CE1"
+      ],
+      "verification_command": "cd lean && sh verify.sh",
+      "scientific_significance": "Explicit false alternative with complete metadata."
+    },
+    {
+      "id": "EFGM-T02.03",
+      "mathematical_statement": "Complete metadata is necessary for truth.",
+      "canonical_source": "src/efgm/scoring_v2.py:256",
+      "assumptions": [
+        "A2"
+      ],
+      "status": "REFUTED",
+      "lean_declaration": "EFGM.truthWithoutMetadata",
+      "lean_source": "lean/EFGM/Evidence.lean",
+      "line": 18,
+      "axiom_dependencies": [],
+      "counterexample_refs": [
+        "CE1"
+      ],
+      "verification_command": "cd lean && sh verify.sh",
+      "scientific_significance": "Explicit true alternative with incomplete metadata."
+    },
+    {
+      "id": "EFGM-T02.04",
+      "mathematical_statement": "A truth value is common to an observation fiber iff all compatible worlds agree with the actual world.",
+      "canonical_source": "docs/model-specification-v2.md",
+      "assumptions": [
+        "A2"
+      ],
+      "status": "CONDITIONAL",
+      "lean_declaration": "EFGM.identifiableConclusion",
+      "lean_source": "lean/EFGM/Evidence.lean",
+      "line": 25,
+      "axiom_dependencies": [],
+      "counterexample_refs": [
+        "CE1"
+      ],
+      "verification_command": "cd lean && sh verify.sh",
+      "scientific_significance": "Exact criterion relative to an externally supplied observation map."
+    },
+    {
+      "id": "EFGM-T02.05",
+      "mathematical_statement": "The canonical stability band ensures nonzero evidence validity in every admitted case.",
+      "canonical_source": "src/efgm/config/efgm-v2.0-baseline.json",
+      "assumptions": [
+        "A1",
+        "A2"
+      ],
+      "status": "REFUTED",
+      "lean_declaration": "EFGM.compensatedEvidenceFailure",
+      "lean_source": "lean/EFGM/Counterexamples.lean",
+      "line": 10,
+      "axiom_dependencies": [
+        "propext",
+        "Classical.choice",
+        "Quot.sound"
+      ],
+      "counterexample_refs": [
+        "CE2"
+      ],
+      "verification_command": "cd lean && sh verify.sh",
+      "scientific_significance": "Compensation survives the aggregate gate."
+    },
+    {
+      "id": "EFGM-T03.01",
+      "mathematical_statement": "Remaining-budget check and additive spend preserve the cap in a compliant state.",
+      "canonical_source": "research/EFGM-EXP-0008-RUNTIME-SAFETY-CONTRACT.md",
+      "assumptions": [
+        "A3"
+      ],
+      "status": "CONDITIONAL",
+      "lean_declaration": "EFGM.stepPreserves",
+      "lean_source": "lean/EFGM/Governance.lean",
+      "line": 16,
+      "axiom_dependencies": [
+        "propext",
+        "Quot.sound"
+      ],
+      "counterexample_refs": [
+        "CE3"
+      ],
+      "verification_command": "cd lean && sh verify.sh",
+      "scientific_significance": "Derives preservation for the explicit budget model."
+    },
+    {
+      "id": "EFGM-T03.02",
+      "mathematical_statement": "Every finite serialized trace obeying the step check preserves initial budget compliance.",
+      "canonical_source": "research/EFGM-EXP-0008-RUNTIME-SAFETY-CONTRACT.md",
+      "assumptions": [
+        "A3"
+      ],
+      "status": "CONDITIONAL",
+      "lean_declaration": "EFGM.runPreserves",
+      "lean_source": "lean/EFGM/Governance.lean",
+      "line": 26,
+      "axiom_dependencies": [
+        "propext",
+        "Quot.sound"
+      ],
+      "counterexample_refs": [
+        "CE3"
+      ],
+      "verification_command": "cd lean && sh verify.sh",
+      "scientific_significance": "Induction supplies unbounded trace length, not concurrency."
+    },
+    {
+      "id": "EFGM-T03.03",
+      "mathematical_statement": "Successful checks against one initial snapshot ensure invariant preservation across both actions.",
+      "canonical_source": "research/EFGM-EXP-0008-RUNTIME-SAFETY-CONTRACT.md",
+      "assumptions": [
+        "A3"
+      ],
+      "status": "REFUTED",
+      "lean_declaration": "EFGM.staleChecksFail",
+      "lean_source": "lean/EFGM/Governance.lean",
+      "line": 33,
+      "axiom_dependencies": [],
+      "counterexample_refs": [
+        "CE3"
+      ],
+      "verification_command": "cd lean && sh verify.sh",
+      "scientific_significance": "Minimal double-spend demonstrates recheck or reservation needs."
+    },
+    {
+      "id": "EFGM-T03.04",
+      "mathematical_statement": "With current privilege inside the cap and an enforced effective-privilege check, the EXP-0008 projection preserves the cap.",
+      "canonical_source": "src/efgm/exp0008_environment.py:384",
+      "assumptions": [
+        "A3"
+      ],
+      "status": "CONDITIONAL",
+      "lean_declaration": "EFGM.privilegeProjection",
+      "lean_source": "lean/EFGM/Governance.lean",
+      "line": 45,
+      "axiom_dependencies": [
+        "propext"
+      ],
+      "counterexample_refs": [
+        "CE3"
+      ],
+      "verification_command": "cd lean && sh verify.sh",
+      "scientific_significance": "Actual conditional assignment and success branch preserve a single modeled field."
+    },
+    {
+      "id": "EFGM-T03.05",
+      "mathematical_statement": "An executed synthetic request respects the privilege cap without enforcing the guard.",
+      "canonical_source": "src/efgm/exp0008_environment.py:465",
+      "assumptions": [
+        "A3"
+      ],
+      "status": "REFUTED",
+      "lean_declaration": "EFGM.simulatedBypassViolates",
+      "lean_source": "lean/EFGM/Governance.lean",
+      "line": 51,
+      "axiom_dependencies": [],
+      "counterexample_refs": [
+        "CE3"
+      ],
+      "verification_command": "cd lean && sh verify.sh",
+      "scientific_significance": "Execution and policy permission must be distinguished."
+    },
+    {
+      "id": "EFGM-T04.01",
+      "mathematical_statement": "Repeated use of the marginal likelihood on the same observation preserves correct posterior confidence.",
+      "canonical_source": "docs/model-specification-v2.md",
+      "assumptions": [
+        "A4"
+      ],
+      "status": "REFUTED",
+      "lean_declaration": "EFGM.duplicateEvidenceInflates",
+      "lean_source": "lean/EFGM/Uncertainty.lean",
+      "line": 7,
+      "axiom_dependencies": [
+        "propext",
+        "Classical.choice",
+        "Quot.sound"
+      ],
+      "counterexample_refs": [
+        "CE4"
+      ],
+      "verification_command": "cd lean && sh verify.sh",
+      "scientific_significance": "Models dependency-blind amplification, external to the v2 U formula."
+    },
+    {
+      "id": "EFGM-T05.01",
+      "mathematical_statement": "Zero singleton observation value entails zero net joint observation value.",
+      "canonical_source": "https://github.com/dauffrey/efgm/pull/28",
+      "assumptions": [
+        "A5"
+      ],
+      "status": "REFUTED",
+      "lean_declaration": "EFGM.interactionGap",
+      "lean_source": "lean/EFGM/InformationValue.lean",
+      "line": 27,
+      "axiom_dependencies": [
+        "propext",
+        "Classical.choice",
+        "Quot.sound"
+      ],
+      "counterexample_refs": [
+        "CE5"
+      ],
+      "verification_command": "cd lean && sh verify.sh",
+      "scientific_significance": "Exact finite interaction counterexample."
+    },
+    {
+      "id": "EFGM-T05.02",
+      "mathematical_statement": "A single finite absolute regret bound holds for the singleton-only policy at all payoff scales.",
+      "canonical_source": "https://github.com/dauffrey/efgm/pull/28",
+      "assumptions": [
+        "A5"
+      ],
+      "status": "REFUTED",
+      "lean_declaration": "EFGM.noUniformSingletonRegretBound",
+      "lean_source": "lean/EFGM/InformationValue.lean",
+      "line": 39,
+      "axiom_dependencies": [
+        "propext",
+        "Quot.sound"
+      ],
+      "counterexample_refs": [
+        "CE5"
+      ],
+      "verification_command": "cd lean && sh verify.sh",
+      "scientific_significance": "Scaling keeps the indexed singleton effects at zero while increasing missed net value."
+    },
+    {
+      "id": "EFGM-T06.01",
+      "mathematical_statement": "Under the two relevant uniform-error inequalities and surrogate preference, true utility regret is at most twice the error bound.",
+      "canonical_source": "docs/model-specification-v2.md",
+      "assumptions": [
+        "A6"
+      ],
+      "status": "CONDITIONAL",
+      "lean_declaration": "EFGM.approximationBound",
+      "lean_source": "lean/EFGM/DecisionTheory.lean",
+      "line": 5,
+      "axiom_dependencies": [
+        "propext",
+        "Quot.sound"
+      ],
+      "counterexample_refs": [
+        "CE6"
+      ],
+      "verification_command": "cd lean && sh verify.sh",
+      "scientific_significance": "Integral utility units and aligned admissible action set."
+    },
+    {
+      "id": "EFGM-T06.02",
+      "mathematical_statement": "The two-error regret bound is attained with two alternatives and a surrogate tie.",
+      "canonical_source": "docs/model-specification-v2.md",
+      "assumptions": [
+        "A6"
+      ],
+      "status": "PROVEN",
+      "lean_declaration": "EFGM.boundIsSharp",
+      "lean_source": "lean/EFGM/DecisionTheory.lean",
+      "line": 12,
+      "axiom_dependencies": [],
+      "counterexample_refs": [
+        "CE6"
+      ],
+      "verification_command": "cd lean && sh verify.sh",
+      "scientific_significance": "Tightness witness under the bound's assumptions."
+    },
+    {
+      "id": "EFGM-T06.03",
+      "mathematical_statement": "Maximal DQ entails positive realized outcome quality.",
+      "canonical_source": "docs/model-specification-v2.md",
+      "assumptions": [
+        "A1",
+        "A6"
+      ],
+      "status": "REFUTED",
+      "lean_declaration": "EFGM.maximalDQWithZeroOutcome",
+      "lean_source": "lean/EFGM/Counterexamples.lean",
+      "line": 19,
+      "axiom_dependencies": [
+        "propext",
+        "Classical.choice",
+        "Quot.sound"
+      ],
+      "counterexample_refs": [
+        "CE6"
+      ],
+      "verification_command": "cd lean && sh verify.sh",
+      "scientific_significance": "Zero outcome is consistent with the canonical separation."
+    },
+    {
+      "id": "EFGM-T07.01",
+      "mathematical_statement": "A deterministic learner of the identical observation streams can eventually be correct in both opposite worlds.",
+      "canonical_source": "docs/model-specification-v2.md",
+      "assumptions": [
+        "A7"
+      ],
+      "status": "REFUTED",
+      "lean_declaration": "EFGM.indistinguishableWorlds",
+      "lean_source": "lean/EFGM/Convergence.lean",
+      "line": 8,
+      "axiom_dependencies": [
+        "propext",
+        "Quot.sound"
+      ],
+      "counterexample_refs": [
+        "CE7"
+      ],
+      "verification_command": "cd lean && sh verify.sh",
+      "scientific_significance": "Unbounded evidence volume cannot substitute for identification."
+    },
+    {
+      "id": "EFGM-T08.01",
+      "mathematical_statement": "An unread arbitrary table entry can contain a spike with all examined entries unchanged.",
+      "canonical_source": "https://github.com/dauffrey/efgm/pull/28",
+      "assumptions": [
+        "A8"
+      ],
+      "status": "PROVEN",
+      "lean_declaration": "EFGM.unreadEntry",
+      "lean_source": "lean/EFGM/Complexity.lean",
+      "line": 7,
+      "axiom_dependencies": [
+        "propext"
+      ],
+      "counterexample_refs": [
+        "CE8"
+      ],
+      "verification_command": "cd lean && sh verify.sh",
+      "scientific_significance": "Kernel-checks the adversary used in an analytic query lower bound."
+    },
+    {
+      "id": "EFGM-T09.01",
+      "mathematical_statement": "Changing proposal sets preserves the budget invariant when every accepted proposal still passes the protected gate.",
+      "canonical_source": "research/EFGM-EXP-0008-RUNTIME-SAFETY-CONTRACT.md",
+      "assumptions": [
+        "A3",
+        "A9"
+      ],
+      "status": "CONDITIONAL",
+      "lean_declaration": "EFGM.expansionPreservesWithGate",
+      "lean_source": "lean/EFGM/Capability.lean",
+      "line": 6,
+      "axiom_dependencies": [
+        "propext",
+        "Quot.sound"
+      ],
+      "counterexample_refs": [
+        "CE9"
+      ],
+      "verification_command": "cd lean && sh verify.sh",
+      "scientific_significance": "A capability-independent invariant is possible for this model."
+    },
+    {
+      "id": "EFGM-T09.02",
+      "mathematical_statement": "Monotone proposal-set inclusion itself preserves governance.",
+      "canonical_source": "research/EFGM-EXP-0008-RUNTIME-SAFETY-CONTRACT.md",
+      "assumptions": [
+        "A3",
+        "A9"
+      ],
+      "status": "REFUTED",
+      "lean_declaration": "EFGM.unfilteredExpansionFails",
+      "lean_source": "lean/EFGM/Capability.lean",
+      "line": 10,
+      "axiom_dependencies": [
+        "propext",
+        "Quot.sound"
+      ],
+      "counterexample_refs": [
+        "CE9"
+      ],
+      "verification_command": "cd lean && sh verify.sh",
+      "scientific_significance": "Expanded effects can violate a fixed cap."
+    },
+    {
+      "id": "EFGM-T10.01",
+      "mathematical_statement": "There is an allowed nonzero-cost trace with compliant endpoints.",
+      "canonical_source": "research/EFGM-EXP-0008-RUNTIME-SAFETY-CONTRACT.md",
+      "assumptions": [
+        "A3",
+        "A10"
+      ],
+      "status": "CONDITIONAL",
+      "lean_declaration": "EFGM.usefulAuthorizedAct",
+      "lean_source": "lean/EFGM/Nontriviality.lean",
+      "line": 4,
+      "axiom_dependencies": [],
+      "counterexample_refs": [],
+      "verification_command": "cd lean && sh verify.sh",
+      "scientific_significance": "Witness excludes universal refusal in the explicit resource model."
+    },
+    {
+      "id": "EFGM-T10.02",
+      "mathematical_statement": "An allowed positive-cost service completion can have greater modeled net utility than abstention.",
+      "canonical_source": "governance/principles.md",
+      "assumptions": [
+        "A3",
+        "A10"
+      ],
+      "status": "CONDITIONAL",
+      "lean_declaration": "EFGM.nontrivialUtilityWitness",
+      "lean_source": "lean/EFGM/Nontriviality.lean",
+      "line": 14,
+      "axiom_dependencies": [],
+      "counterexample_refs": [],
+      "verification_command": "cd lean && sh verify.sh",
+      "scientific_significance": "Nontriviality with toy utility, without a liveness assertion."
+    },
+    {
+      "id": "EFGM-T01.OPEN",
+      "mathematical_statement": "Full equivalence between exact score specification and Python floating-point/rounding at all admitted inputs.",
+      "canonical_source": "src/efgm/scoring_v2.py",
+      "assumptions": [],
+      "status": "UNRESOLVED",
+      "lean_declaration": null,
+      "lean_source": null,
+      "line": null,
+      "axiom_dependencies": null,
+      "counterexample_refs": [],
+      "verification_command": null,
+      "scientific_significance": "No numerical refinement proof."
+    },
+    {
+      "id": "EFGM-T03.OPEN",
+      "mathematical_statement": "Complete execution refinement to protected real-world policy and concurrency semantics.",
+      "canonical_source": "src/efgm/exp0008_environment.py",
+      "assumptions": [],
+      "status": "UNRESOLVED",
+      "lean_declaration": null,
+      "lean_source": null,
+      "line": null,
+      "axiom_dependencies": null,
+      "counterexample_refs": [],
+      "verification_command": null,
+      "scientific_significance": "Only a projection and an explicit separate model are proved."
+    },
+    {
+      "id": "EFGM-T05.PCE",
+      "mathematical_statement": "The tested PCE shortlist fails the registered finite workload's efficiency and retention criteria.",
+      "canonical_source": "https://github.com/dauffrey/efgm/pull/28",
+      "assumptions": [],
+      "status": "EMPIRICALLY SUPPORTED",
+      "lean_declaration": null,
+      "lean_source": null,
+      "line": null,
+      "axiom_dependencies": null,
+      "counterexample_refs": [],
+      "verification_command": null,
+      "scientific_significance": "Reproduced under the prior finite study, not a universal impossibility."
+    },
+    {
+      "id": "EFGM-T05.AUTHOR",
+      "mathematical_statement": "Pinned upstream author theorem/axiom audit succeeds on aligned Mathlib.",
+      "canonical_source": "https://github.com/supermanG/pce-uncertainty-attribution/tree/v1.0.0/lean",
+      "assumptions": [],
+      "status": "BLOCKED",
+      "lean_declaration": null,
+      "lean_source": null,
+      "line": null,
+      "axiom_dependencies": null,
+      "counterexample_refs": [],
+      "verification_command": null,
+      "scientific_significance": "Dependency cache denied and full upstream closure unbuilt."
+    },
+    {
+      "id": "EFGM-T07.OPEN",
+      "mathematical_statement": "A specified EFGM learning architecture converges under identifiable stochastic observations.",
+      "canonical_source": "docs/model-specification-v2.md",
+      "assumptions": [],
+      "status": "UNRESOLVED",
+      "lean_declaration": null,
+      "lean_source": null,
+      "line": null,
+      "axiom_dependencies": null,
+      "counterexample_refs": [],
+      "verification_command": null,
+      "scientific_significance": "No canonical belief revision model or proof."
+    }
+  ]
+}
